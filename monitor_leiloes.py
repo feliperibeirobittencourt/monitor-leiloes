@@ -133,6 +133,12 @@ VARIANTES = {
     "Teófilo Dias": ["Theophilo Dias"],
     "Tomás Antônio Gonzaga": ["Thomaz Antonio Gonzaga"],
     "Joaquim Manuel de Macedo": ["Joaquim Manoel de Macedo"],
+    # "Hipólito da Costa" é como a ABL/tradição o chamam, mas o nome
+    # completo é Hipólito José da Costa — catálogos de leilão costumam
+    # escrever por extenso ("COSTA, Hipólito José da."), e o "José" no
+    # meio quebra o casamento por frase mesmo com a variante invertida
+    # (frase fica "costa hipolito jose da", não "costa hipolito da").
+    "Hipólito da Costa": ["Hipólito José da Costa"],
 }
 
 
